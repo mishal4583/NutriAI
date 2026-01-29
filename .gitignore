@@ -1,0 +1,37 @@
+# =========================
+# Flutter
+# =========================
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+
+# Firebase secrets
+nutri_ai/lib/firebase_options.dart
+nutri_ai/android/app/google-services.json
+nutri_ai/ios/Runner/GoogleService-Info.plist
+
+# =========================
+# Backend (Flask / ML)
+# =========================
+nutri_ai_backend/uploads/
+nutri_ai_backend/__pycache__/
+*.pkl
+*.joblib
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
